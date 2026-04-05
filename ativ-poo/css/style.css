@@ -1,0 +1,84 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+
+body{
+    font-size: 100%;
+    background: linear-gradient(68.15deg, #1e3c72 16.62%, #2a5298 85.61%);
+    color: #ffffff;
+    min-height: 100vh; /* ocupa a tela toda */
+    display: flex;
+    flex-direction: column;
+}
+
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+header h1{
+    font-size: 32px;
+}
+
+
+main{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 48px 0;
+    padding: 24px;
+    border-top: 0.4px solid #ffffff40;
+    border-bottom: 0.4px solid #ffffff40;
+    text-align: center;
+}
+
+main h2{
+    font-size: 24px;
+}
+
+main h3{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* Botão */
+.botão{
+    background-color: #2a5298;
+    width: 185px;
+    height: 60px;
+    border: none;
+    border-radius: 20px;
+    font-size: 20px;
+    color: white;
+    box-shadow: 4px 5px 4px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover funcionando de verdade */
+.botão:hover{
+    background-color: #1e3c72 ;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer{
+    padding: 32px;
+    border-top:#ffffff40;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 14px;
+    opacity: 0.8;
+}
